@@ -1,7 +1,6 @@
 class Solution {
 public:
     int find(vector<int>& nums,int k,int mid){
-        int maxSum = INT_MIN;
         int sum=0;
         int subdiv=1;
         for(int i =0;i<nums.size();i++){
@@ -9,7 +8,6 @@ public:
                 sum+=nums[i];
             }
             else{
-                maxSum = max(sum,maxSum);
                 sum = nums[i];
                 subdiv++;
             }

@@ -1,6 +1,6 @@
 class Solution {
 public:
-    int find(vector<int>& nums,int k,int mid){
+    bool find(vector<int>& nums,int k,int mid){
         int sum=0;
         int subdiv=1;
         for(int i =0;i<nums.size();i++){

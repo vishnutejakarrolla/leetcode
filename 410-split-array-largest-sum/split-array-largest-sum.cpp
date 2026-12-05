@@ -14,10 +14,8 @@ public:
                 subdiv++;
             }
         }
-        if(subdiv<=k){
-            return maxSum;
-        }
-        return -1; 
+       return subdiv<=k;
+ 
     }
     int splitArray(vector<int>& nums, int k) {
         int l = *max_element(nums.begin(),nums.end());
@@ -26,7 +24,7 @@ public:
         while(l<=r){
             int mid = l+(r-l)/2;
 
-            if(find(nums,k,mid)!=-1){
+            if(find(nums,k,mid)){
                 r = mid-1;
             }
             else{

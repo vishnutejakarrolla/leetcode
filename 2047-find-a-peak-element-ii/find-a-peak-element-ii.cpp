@@ -1,10 +1,10 @@
 class Solution {
 public:
-    int maxInd(vector<vector<int>>&mat,int n,int m,int mid){
+    int maxInd(vector<vector<int>>&mat,int n,int mid){
         int maxVal = 0;
         int ind = 0;
 
-        for(int i =0;i<n;i++){
+        for(int i = 0;i<n;i++){
             if(mat[i][mid]>maxVal){
                 maxVal = mat[i][mid];
                 ind = i;
@@ -22,7 +22,7 @@ public:
         while(l<=r){
             int mid = l+(r-l)/2;
 
-            int maxRowInd = maxInd(mat,n,m,mid);
+            int maxRowInd = maxInd(mat,n,mid);
 
             int left = (mid > 0) ? mat[maxRowInd][mid - 1] : -1;
             int right = (mid < m - 1) ? mat[maxRowInd][mid + 1] : -1;

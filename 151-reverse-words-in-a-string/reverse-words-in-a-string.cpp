@@ -13,7 +13,7 @@ public:
         int n = s.length();
         reverse(s,n,0,n-1);
 
-        int i=0;
+        int i = 0;
         int l = 0;
         int r = 0;
         while(i<n){
